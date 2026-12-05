@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:3DDC84&height=220&section=header&text=Parth&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%201%2B%20Year%20Experience&descAlignY=58&descAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:3DDC84&height=220&section=header&text=Parth&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%201.5%2B%20Years%20Experience&descAlignY=58&descAlign=50"/>
 
 <img
   src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=3DDC84&center=true&vCenter=true&width=750&lines=Building+Cloud-Native+Data+Platforms+%E2%98%81%EF%B8%8F;Azure+%7C+Databricks+%7C+Snowflake;ETL%2FELT+Pipelines+that+Scale+%E2%9A%A1;Data+that+Doesn't+Just+Move+%E2%80%94+It+Thinks+%F0%9F%A7%A0"
@@ -23,7 +23,7 @@
 
 ## 🚀 About Me
 
-I'm a **Data Engineer with 1.5+ year of experience**, specializing in **cloud‑native, scalable data platforms** on **Microsoft Azure, Databricks, and Snowflake**. I build **ETL/ELT pipelines** that are reliable, high‑performance, and production‑grade — using **Python, PySpark, SQL, dbt, and Apache Airflow** to turn raw data into clean, analytics‑ready datasets. I'm also learning, exploring, and integrating **Machine Learning, MLOps, and Generative AI** — including **RAG pipelines, vector databases, and prompt engineering** — into my core data engineering practice.
+I'm a **Data Engineer with 1.5+ years of experience**, specializing in **cloud‑native, scalable data platforms** on **Microsoft Azure, Databricks, and Snowflake**. I build **ETL/ELT pipelines** that are reliable, high‑performance, and production‑grade — using **Python, PySpark, SQL, dbt, and Apache Airflow** to turn raw data into clean, analytics‑ready datasets. I'm also learning, exploring, and integrating **Machine Learning, MLOps, and Generative AI** — including **RAG pipelines, vector databases, and prompt engineering** — into my core data engineering practice.
 
 **💡 Core strengths:**
 - ⚡ End-to-end ETL/ELT pipeline design and development
